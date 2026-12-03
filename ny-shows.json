@@ -1,102 +1,6 @@
 {
   "shows": [
     {
-      "title": "Cold Plunge with Kurt Braunohler",
-      "venue": "Union Hall",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": null,
-      "description": "Cold Plunge with Kurt Braunohler",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "10:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "10:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "11:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Braver Angels Presents Generation Uncoupled",
-      "venue": "Comedy Cellar",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "6:00 pm",
-      "description": "Braver Angels Presents Generation Uncoupled: The New Gender Divide",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "7:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "7:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "7:35 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "8:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "8:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "9:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-02T00:00:00.000Z",
-      "time": "9:35 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "MUSICAL COMEDY SAVES CHRISTMAS",
       "venue": "Union Hall",
       "date": "2026-12-03T00:00:00.000Z",
@@ -145,14 +49,6 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
-      "title": "NERD NITE",
-      "venue": "Caveat",
-      "date": "2026-12-03T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/nerd-nite-2026-12-03"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
       "date": "2026-12-03T00:00:00.000Z",
@@ -191,14 +87,6 @@
       "time": "9:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "MAJOR FIX",
-      "venue": "Caveat",
-      "date": "2026-12-03T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/major-fix-2026-12-03"
     },
     {
       "title": "Comedy Showcase",
@@ -725,7 +613,7 @@
       "venue": "Caveat",
       "date": "2026-12-07T00:00:00.000Z",
       "time": "6:30 PM",
-      "description": "In-person & Livestream",
+      "description": "In-person",
       "url": "https://caveat.nyc/events/night-science-2026-12-07"
     },
     {
@@ -879,6 +767,14 @@
       "time": "9:35 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Ruby Setnik & Friends",
+      "venue": "Union Hall",
+      "date": "2026-12-09T00:00:00.000Z",
+      "time": null,
+      "description": "Ruby Setnik & Friends",
+      "url": "https://unionhallny.com/calendar"
     },
     {
       "title": "Gavin Matts: (failure)",
@@ -1145,6 +1041,14 @@
       "url": "https://caveat.nyc/events/econ-lol-2026-12-11"
     },
     {
+      "title": "Ali Macofsky & Super Special Guests",
+      "venue": "Union Hall",
+      "date": "2026-12-12T00:00:00.000Z",
+      "time": null,
+      "description": "Ali Macofsky & Super Special Guests",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Conor Janda",
       "venue": "Union Hall",
       "date": "2026-12-12T00:00:00.000Z",
@@ -1175,6 +1079,30 @@
       "time": "1:30 PM",
       "description": "In-person & Livestream",
       "url": "https://caveat.nyc/events/the-bisque-comedy-for-charity-12-12-2026"
+    },
+    {
+      "title": "HAHAPOCALYPSE",
+      "venue": "Caveat",
+      "date": "2026-12-12T00:00:00.000Z",
+      "time": "4:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/hahapocalypse-2026-12-12"
+    },
+    {
+      "title": "ISABELLA & SYDNEY'S CHRISTMAS SPECTACULAR",
+      "venue": "Caveat",
+      "date": "2026-12-12T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/isabella-sydneys-christmas-spectacular-2026-12-12"
+    },
+    {
+      "title": "BOOKS & BURLESQUE",
+      "venue": "Caveat",
+      "date": "2026-12-12T00:00:00.000Z",
+      "time": "9:30 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/books-burlesque-2026-12-12"
     },
     {
       "title": "Jenny & Alex Try New Jokes",
@@ -1247,6 +1175,14 @@
       "time": "7:01 pm",
       "description": "An Hour with Keith Robinson Show: Final Fat",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Invisible Architecture: An Evening of Comedy with Charlie Flynn",
+      "venue": "Union Hall",
+      "date": "2026-12-16T00:00:00.000Z",
+      "time": null,
+      "description": "Invisible Architecture: An Evening of Comedy with Charlie Flynn",
+      "url": "https://unionhallny.com/calendar"
     },
     {
       "title": "Comedy Showcase",
@@ -1545,31 +1481,23 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "GOOD WORK LIVE!",
+      "title": "NERD NITE: SANTACON, BIZARRE PRODUCT TESTING, AND THEFT OF ST. NICK’S CORPSE",
       "venue": "Caveat",
-      "date": "2027-12-01T00:00:00.000Z",
+      "date": "2027-12-03T00:00:00.000Z",
       "time": "7:00 PM",
       "description": "In-person",
-      "url": "https://caveat.nyc/events/good-work-live-2026-12-01"
+      "url": "https://caveat.nyc/events/nerd-nite-2026-12-03"
     },
     {
-      "title": "SAGEMATCH",
+      "title": "MAJOR FIX",
       "venue": "Caveat",
-      "date": "2027-12-01T00:00:00.000Z",
+      "date": "2027-12-03T00:00:00.000Z",
       "time": "9:30 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/sagematch-2026-12-01"
-    },
-    {
-      "title": "NEXT SLIDE PLEASE",
-      "venue": "Caveat",
-      "date": "2027-12-02T00:00:00.000Z",
-      "time": "7:00 PM",
       "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/next-slide-please-2026-12-02"
+      "url": "https://caveat.nyc/events/major-fix-2026-12-03"
     }
   ],
-  "lastUpdated": "2026-12-02T00:59:30.239592Z",
+  "lastUpdated": "2026-12-03T06:11:17.586827Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1579,5 +1507,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 196
+  "totalShows": 187
 }
