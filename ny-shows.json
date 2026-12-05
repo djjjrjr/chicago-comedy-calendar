@@ -1,150 +1,6 @@
 {
   "shows": [
     {
-      "title": "Whiplash",
-      "venue": "Union Hall",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": null,
-      "description": "Whiplash",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Isa Medina and Friends",
-      "venue": "Union Hall",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": null,
-      "description": "Isa Medina and Friends",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "KARAOKE TREMENDOUS",
-      "venue": "Union Hall",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": null,
-      "description": "KARAOKE TREMENDOUS",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "10:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "10:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "11:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "11:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "11:55 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "12:30 am",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "12:55 am",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "6:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "6:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "7:01 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "7:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "8:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "8:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "9:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-04T00:00:00.000Z",
-      "time": "9:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "Liam Dalton Live",
       "venue": "Union Hall",
       "date": "2026-12-05T00:00:00.000Z",
@@ -233,14 +89,6 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
-      "title": "GET WORK: COMICS INTERVIEW FOR REAL JOBS (USING FAKE RESUMES)",
-      "venue": "Caveat",
-      "date": "2026-12-05T00:00:00.000Z",
-      "time": "1:30 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/get-work-2026-12-05"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar - Village Underground",
       "date": "2026-12-05T00:00:00.000Z",
@@ -255,14 +103,6 @@
       "time": "6:45 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "TOM D'S BIG NEW YORK SHOW",
-      "venue": "Caveat",
-      "date": "2026-12-05T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/tom-ds-big-new-york-show-2026-12-05"
     },
     {
       "title": "Comedy Showcase",
@@ -303,14 +143,6 @@
       "time": "9:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "THEY BLINDED ME WITH SCIENCE PRESENTS FINS",
-      "venue": "Caveat",
-      "date": "2026-12-05T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/they-blinded-me-with-science-presents-fins-2026-12-05"
     },
     {
       "title": "Comedy Showcase",
@@ -1033,6 +865,14 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
+      "title": "COMEDIANS INTERVIEW EXPERTS: TALKING WITH DOLPHINS WITH BRIAN FUREY AND DIANA REISS",
+      "venue": "Caveat",
+      "date": "2026-12-13T00:00:00.000Z",
+      "time": "7:30 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/comedians-interview-experts-talking-with-dolphins-with-brian-furey-and-diana-reiss-2026-12-13"
+    },
+    {
       "title": "Untitled New Miss Claus Musical",
       "venue": "Union Hall",
       "date": "2026-12-14T00:00:00.000Z",
@@ -1047,6 +887,14 @@
       "time": null,
       "description": "Untitled New Miss Claus Musical (second show added)",
       "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "AND SCENE",
+      "venue": "Caveat",
+      "date": "2026-12-14T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/and-scene-2026-12-14"
     },
     {
       "title": "Comedy Showcase",
@@ -1103,6 +951,14 @@
       "time": "6:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Caitlin Cook: Mooreeffoc",
+      "venue": "Union Hall",
+      "date": "2026-12-17T00:00:00.000Z",
+      "time": null,
+      "description": "Caitlin Cook: Mooreeffoc",
+      "url": "https://unionhallny.com/calendar"
     },
     {
       "title": "Holmes Street",
@@ -1513,23 +1369,31 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "IMMIGRANT JAM",
+      "title": "GET WORK: COMICS INTERVIEW FOR REAL JOBS (USING FAKE RESUMES)",
       "venue": "Caveat",
-      "date": "2027-12-04T00:00:00.000Z",
-      "time": "7:00 PM",
+      "date": "2027-12-05T00:00:00.000Z",
+      "time": "1:30 PM",
       "description": "In-person",
-      "url": "https://caveat.nyc/events/immigrant-jam-2026-12-04"
+      "url": "https://caveat.nyc/events/get-work-2026-12-05"
     },
     {
-      "title": "ARGUMENTS AND GRIEVANCES",
+      "title": "TOM D'S BIG NEW YORK SHOW",
       "venue": "Caveat",
-      "date": "2027-12-04T00:00:00.000Z",
+      "date": "2027-12-05T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/tom-ds-big-new-york-show-2026-12-05"
+    },
+    {
+      "title": "THEY BLINDED ME WITH SCIENCE PRESENTS FINS",
+      "venue": "Caveat",
+      "date": "2027-12-05T00:00:00.000Z",
       "time": "9:30 PM",
       "description": "In-person",
-      "url": "https://caveat.nyc/events/arguments-and-grievances-2026-12-04"
+      "url": "https://caveat.nyc/events/they-blinded-me-with-science-presents-fins-2026-12-05"
     }
   ],
-  "lastUpdated": "2026-12-04T06:51:18.022357Z",
+  "lastUpdated": "2026-12-05T15:11:38.813697Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1539,5 +1403,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 191
+  "totalShows": 174
 }
