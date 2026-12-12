@@ -1,150 +1,6 @@
 {
   "shows": [
     {
-      "title": "Hack City Comedy with Mic Nguyen and Jenny Arimoto",
-      "venue": "Union Hall",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": null,
-      "description": "Hack City Comedy with Mic Nguyen and Jenny Arimoto",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Nico Carney Live!",
-      "venue": "Union Hall",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": null,
-      "description": "Nico Carney Live!",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "KARAOKE TREMENDOUS",
-      "venue": "Union Hall",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": null,
-      "description": "KARAOKE TREMENDOUS",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "10:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "10:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "11:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "11:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "11:55 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "12:30 am",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "12:55 am",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "6:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "6:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "7:01 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "7:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "8:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "8:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "9:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-11T00:00:00.000Z",
-      "time": "9:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "Ali Macofsky & Super Special Guests",
       "venue": "Union Hall",
       "date": "2026-12-12T00:00:00.000Z",
@@ -233,22 +89,6 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
-      "title": "THE BISQUE: COMEDY FOR CHARITY.",
-      "venue": "Caveat",
-      "date": "2026-12-12T00:00:00.000Z",
-      "time": "1:30 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/the-bisque-comedy-for-charity-12-12-2026"
-    },
-    {
-      "title": "HAHAPOCALYPSE",
-      "venue": "Caveat",
-      "date": "2026-12-12T00:00:00.000Z",
-      "time": "4:00 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/hahapocalypse-2026-12-12"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar - Village Underground",
       "date": "2026-12-12T00:00:00.000Z",
@@ -263,14 +103,6 @@
       "time": "6:45 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "ISABELLA & SYDNEY'S CHRISTMAS SPECTACULAR",
-      "venue": "Caveat",
-      "date": "2026-12-12T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/isabella-sydneys-christmas-spectacular-2026-12-12"
     },
     {
       "title": "Comedy Showcase",
@@ -311,14 +143,6 @@
       "time": "9:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "BOOKS & BURLESQUE",
-      "venue": "Caveat",
-      "date": "2026-12-12T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/books-burlesque-2026-12-12"
     },
     {
       "title": "Comedy Showcase",
@@ -705,20 +529,20 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
-      "title": "PITCH ROAST LIVE",
-      "venue": "Caveat",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "6:00 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/pitch-roast-live-2026-12-16"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar",
       "date": "2026-12-16T00:00:00.000Z",
       "time": "6:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "PITCH ROAST LIVE",
+      "venue": "Caveat",
+      "date": "2026-12-16T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/pitch-roast-live-2026-12-16"
     },
     {
       "title": "Comedy Showcase",
@@ -993,12 +817,36 @@
       "url": "https://caveat.nyc/events/ruined-2026-12-20"
     },
     {
+      "title": "THE POWER JOKER: A ROBERT MOSES HOLIDAY SPECTACULAR",
+      "venue": "Caveat",
+      "date": "2026-12-20T00:00:00.000Z",
+      "time": "5:00 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/the-power-joker-a-robert-moses-comedy-show-2026-12-20"
+    },
+    {
+      "title": "PUPPETS COME HOME PRESENTS: WINTER SPECTACULAR!",
+      "venue": "Caveat",
+      "date": "2026-12-20T00:00:00.000Z",
+      "time": "7:30 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/puppets-come-home-presents-winter-spectacular-2026-12-20"
+    },
+    {
       "title": "Frankenstein's Baby",
       "venue": "Union Hall",
       "date": "2026-12-21T00:00:00.000Z",
       "time": null,
       "description": "Frankenstein's Baby",
       "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "NYC PUN OFF - HOLIDAY EDITION",
+      "venue": "Caveat",
+      "date": "2026-12-21T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/nyc-pun-off-holiday-edition-2026-12-21"
     },
     {
       "title": "Comedy Showcase",
@@ -1489,23 +1337,31 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "VOCABARET: ALPHABETS",
+      "title": "HAHAPOCALYPSE",
       "venue": "Caveat",
-      "date": "2027-12-11T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/vocabaret-2026-12-11"
+      "date": "2027-12-12T00:00:00.000Z",
+      "time": "4:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/hahapocalypse-2026-12-12"
     },
     {
-      "title": "ECON LOL",
+      "title": "ISABELLA & SYDNEY'S CHRISTMAS SPECTACULAR",
       "venue": "Caveat",
-      "date": "2027-12-11T00:00:00.000Z",
+      "date": "2027-12-12T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/isabella-sydneys-christmas-spectacular-2026-12-12"
+    },
+    {
+      "title": "BOOKS & BURLESQUE",
+      "venue": "Caveat",
+      "date": "2027-12-12T00:00:00.000Z",
       "time": "9:30 PM",
       "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/econ-lol-2026-12-11"
+      "url": "https://caveat.nyc/events/books-burlesque-2026-12-12"
     }
   ],
-  "lastUpdated": "2026-12-11T22:56:58.238053Z",
+  "lastUpdated": "2026-12-12T21:33:32.060795Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1515,5 +1371,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 188
+  "totalShows": 170
 }
