@@ -1121,12 +1121,84 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "New Year's Eve Time Machine! *Tickets available at the door only.",
+      "venue": "Union Hall",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": null,
+      "description": "New Year's Eve Time Machine! *Tickets available at the door only.",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - MacDougal Street",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "10:00 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - Village Underground",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "10:01 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "10:30 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "10:31 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
       "title": "IN BED BY 1:00",
       "venue": "Caveat",
       "date": "2026-12-31T00:00:00.000Z",
       "time": "7:00 PM",
       "description": "In-person",
       "url": "https://caveat.nyc/events/in-bed-by-100-2026-12-31"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - MacDougal Street",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "8:00 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - Village Underground",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "8:01 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "8:30 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
+      "date": "2026-12-31T00:00:00.000Z",
+      "time": "8:31 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
       "title": "KARAOKE TREMENDOUS",
@@ -1151,6 +1223,14 @@
       "time": null,
       "description": "Zach Schiffman: FLIGHT RISK",
       "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "SEATBELTS, KIDS! THE UNAUTHORIZED MAGIC SCHOOL BUS PARODY MUSICAL",
+      "venue": "Caveat",
+      "date": "2027-01-02T00:00:00.000Z",
+      "time": "4:00 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/seatbelts-kids-the-unauthorized-magic-school-bus-parody-musical-2027-01-02"
     },
     {
       "title": "Frankenstein's Baby",
@@ -1273,6 +1353,14 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
+      "title": "Robert Kelly",
+      "venue": "Comedy Cellar",
+      "date": "2027-01-12T00:00:00.000Z",
+      "time": "7:00 pm",
+      "description": "Robert Kelly: New Material",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
       "title": "Sophie Buddle",
       "venue": "Union Hall",
       "date": "2027-01-13T00:00:00.000Z",
@@ -1326,6 +1414,14 @@
       "date": "2027-01-23T00:00:00.000Z",
       "time": null,
       "description": "Marcia Belsky: short plays",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Nick Mestad: Body Of Work",
+      "venue": "Union Hall",
+      "date": "2027-01-23T00:00:00.000Z",
+      "time": null,
+      "description": "Nick Mestad: Body Of Work",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1569,14 +1665,6 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "STORY-OKE: SING AND TELL",
-      "venue": "Caveat",
-      "date": "2027-12-15T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/story-oke-sing-and-tell-2026-12-15"
-    },
-    {
       "title": "PITCH ROAST LIVE",
       "venue": "Caveat",
       "date": "2027-12-16T00:00:00.000Z",
@@ -1593,7 +1681,7 @@
       "url": "https://caveat.nyc/events/sorry-were-here-2026-12-16"
     }
   ],
-  "lastUpdated": "2026-12-16T02:01:14.905399Z",
+  "lastUpdated": "2026-12-16T16:50:06.990055Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1603,5 +1691,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 199
+  "totalShows": 210
 }
