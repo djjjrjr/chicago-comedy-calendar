@@ -1,94 +1,6 @@
 {
   "shows": [
     {
-      "title": "Invisible Architecture: An Evening of Comedy with Charlie Flynn",
-      "venue": "Union Hall",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": null,
-      "description": "Invisible Architecture: An Evening of Comedy with Charlie Flynn",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "10:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "10:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "11:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "6:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "7:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "7:35 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "8:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "8:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "9:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-16T00:00:00.000Z",
-      "time": "9:35 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "Caitlin Cook: Mooreeffoc",
       "venue": "Union Hall",
       "date": "2026-12-17T00:00:00.000Z",
@@ -137,14 +49,6 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
-      "title": "FACTS MACHINE: SCIENCE COMEDY & TRIVIA!",
-      "venue": "Caveat",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/facts-machine-science-comedy-trivia-2026-12-17"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
       "date": "2026-12-17T00:00:00.000Z",
@@ -183,14 +87,6 @@
       "time": "9:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "SCIENCE TONIGHT! - NUCLEAR SANTA",
-      "venue": "Caveat",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/science-tonight-nuclear-santa-2026-12-17"
     },
     {
       "title": "Comedy Showcase",
@@ -1233,6 +1129,22 @@
       "url": "https://caveat.nyc/events/seatbelts-kids-the-unauthorized-magic-school-bus-parody-musical-2027-01-02"
     },
     {
+      "title": "TOM D'S BIG NEW YORK SHOW",
+      "venue": "Caveat",
+      "date": "2027-01-02T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/tom-ds-big-new-york-show-2027-01-02"
+    },
+    {
+      "title": "A NIGHT OF UN-TOPICAL COMEDY",
+      "venue": "Caveat",
+      "date": "2027-01-02T00:00:00.000Z",
+      "time": "9:30 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/a-night-of-un-topical-comedy-2027-01-02"
+    },
+    {
       "title": "Frankenstein's Baby",
       "venue": "Union Hall",
       "date": "2027-01-04T00:00:00.000Z",
@@ -1369,6 +1281,14 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar",
+      "date": "2027-01-13T00:00:00.000Z",
+      "time": "7:00 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
       "title": "Blondes Have More Fun",
       "venue": "Union Hall",
       "date": "2027-01-14T00:00:00.000Z",
@@ -1377,11 +1297,27 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "Dave Merheje Live",
+      "venue": "Union Hall",
+      "date": "2027-01-15T00:00:00.000Z",
+      "time": null,
+      "description": "Dave Merheje Live",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Jamie Wolf: Psycho",
       "venue": "Union Hall",
       "date": "2027-01-16T00:00:00.000Z",
       "time": null,
       "description": "Jamie Wolf: Psycho",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Neel Ghosh: Pagol",
+      "venue": "Union Hall",
+      "date": "2027-01-16T00:00:00.000Z",
+      "time": null,
+      "description": "Neel Ghosh: Pagol",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1422,6 +1358,14 @@
       "date": "2027-01-23T00:00:00.000Z",
       "time": null,
       "description": "Nick Mestad: Body Of Work",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Isa & Friends Solve Your Problems",
+      "venue": "Union Hall",
+      "date": "2027-01-23T00:00:00.000Z",
+      "time": null,
+      "description": "Isa & Friends Solve Your Problems",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1665,23 +1609,23 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "PITCH ROAST LIVE",
+      "title": "FACTS MACHINE: SCIENCE COMEDY & TRIVIA!",
       "venue": "Caveat",
-      "date": "2027-12-16T00:00:00.000Z",
+      "date": "2027-12-17T00:00:00.000Z",
       "time": "7:00 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/pitch-roast-live-2026-12-16"
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/facts-machine-science-comedy-trivia-2026-12-17"
     },
     {
-      "title": "SORRY WE'RE HERE: A SKETCH SHOW",
+      "title": "SCIENCE TONIGHT! - NUCLEAR SANTA",
       "venue": "Caveat",
-      "date": "2027-12-16T00:00:00.000Z",
+      "date": "2027-12-17T00:00:00.000Z",
       "time": "9:30 PM",
       "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/sorry-were-here-2026-12-16"
+      "url": "https://caveat.nyc/events/science-tonight-nuclear-santa-2026-12-17"
     }
   ],
-  "lastUpdated": "2026-12-16T16:50:06.990055Z",
+  "lastUpdated": "2026-12-17T12:21:27.024334Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1691,5 +1635,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 210
+  "totalShows": 203
 }
