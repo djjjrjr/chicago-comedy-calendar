@@ -1,102 +1,6 @@
 {
   "shows": [
     {
-      "title": "Caitlin Cook: Mooreeffoc",
-      "venue": "Union Hall",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": null,
-      "description": "Caitlin Cook: Mooreeffoc",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "10:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "10:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "11:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "11:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "6:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "7:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "7:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "8:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "8:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "9:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-17T00:00:00.000Z",
-      "time": "9:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "Holmes Street",
       "venue": "Union Hall",
       "date": "2026-12-18T00:00:00.000Z",
@@ -193,14 +97,6 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
-      "title": "BEST CHRISTMAS EVER!",
-      "venue": "Caveat",
-      "date": "2026-12-18T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/brendon-lemon-2026-12-18"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
       "date": "2026-12-18T00:00:00.000Z",
@@ -241,14 +137,6 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
-      "title": "DRUNK PLANET EARTH",
-      "venue": "Caveat",
-      "date": "2026-12-18T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/drunk-planet-earth-2026-12-18"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
       "date": "2026-12-18T00:00:00.000Z",
@@ -270,6 +158,14 @@
       "date": "2026-12-19T00:00:00.000Z",
       "time": null,
       "description": "CRANK THAT Comedy Show",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Crank that Holiday Party with DJ Sunny Dee",
+      "venue": "Union Hall",
+      "date": "2026-12-19T00:00:00.000Z",
+      "time": null,
+      "description": "Crank that Holiday Party with DJ Sunny Dee",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1145,6 +1041,14 @@
       "url": "https://caveat.nyc/events/a-night-of-un-topical-comedy-2027-01-02"
     },
     {
+      "title": "A CONFESSIONAL OF A RECOVERING CATHOLIC: THE MUSICAL",
+      "venue": "Caveat",
+      "date": "2027-01-03T00:00:00.000Z",
+      "time": "2:30 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/a-confessional-of-a-recovering-catholic-the-musical-2027-01-03"
+    },
+    {
       "title": "Frankenstein's Baby",
       "venue": "Union Hall",
       "date": "2027-01-04T00:00:00.000Z",
@@ -1167,6 +1071,14 @@
       "time": "6:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "THE NEW YORK GROOVE LIVE!",
+      "venue": "Caveat",
+      "date": "2027-01-05T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/the-new-york-groove-live-2027-01-05"
     },
     {
       "title": "Comedy Showcase",
@@ -1265,6 +1177,14 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
+      "title": "PRETTY MAJOR Hosted by Jay Jurden",
+      "venue": "Union Hall",
+      "date": "2027-01-12T00:00:00.000Z",
+      "time": null,
+      "description": "PRETTY MAJOR Hosted by Jay Jurden",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Robert Kelly",
       "venue": "Comedy Cellar",
       "date": "2027-01-12T00:00:00.000Z",
@@ -1295,6 +1215,14 @@
       "time": null,
       "description": "Blondes Have More Fun",
       "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar",
+      "date": "2027-01-14T00:00:00.000Z",
+      "time": "7:01 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
       "title": "Dave Merheje Live",
@@ -1361,14 +1289,6 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "Isa & Friends Solve Your Problems",
-      "venue": "Union Hall",
-      "date": "2027-01-23T00:00:00.000Z",
-      "time": null,
-      "description": "Isa & Friends Solve Your Problems",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
       "title": "Jonathan van Halem Special Taping (early show)",
       "venue": "Union Hall",
       "date": "2027-01-24T00:00:00.000Z",
@@ -1382,6 +1302,14 @@
       "date": "2027-01-24T00:00:00.000Z",
       "time": null,
       "description": "Jonathan van Halem Special Taping (late show)",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "PRETTY MAJOR Hosted by Jay Jurden",
+      "venue": "Union Hall",
+      "date": "2027-01-26T00:00:00.000Z",
+      "time": null,
+      "description": "PRETTY MAJOR Hosted by Jay Jurden",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1446,6 +1374,14 @@
       "date": "2027-02-07T00:00:00.000Z",
       "time": null,
       "description": "(CLASS) Become a Cemetery Explorer & Symbol Decoder",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Forlorn: An Hour Of Bridget Foley",
+      "venue": "Union Hall",
+      "date": "2027-02-18T00:00:00.000Z",
+      "time": null,
+      "description": "Forlorn: An Hour Of Bridget Foley",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1609,23 +1545,23 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "FACTS MACHINE: SCIENCE COMEDY & TRIVIA!",
+      "title": "BEST CHRISTMAS EVER!",
       "venue": "Caveat",
-      "date": "2027-12-17T00:00:00.000Z",
+      "date": "2027-12-18T00:00:00.000Z",
       "time": "7:00 PM",
       "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/facts-machine-science-comedy-trivia-2026-12-17"
+      "url": "https://caveat.nyc/events/brendon-lemon-2026-12-18"
     },
     {
-      "title": "SCIENCE TONIGHT! - NUCLEAR SANTA",
+      "title": "DRUNK PLANET EARTH",
       "venue": "Caveat",
-      "date": "2027-12-17T00:00:00.000Z",
+      "date": "2027-12-18T00:00:00.000Z",
       "time": "9:30 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/science-tonight-nuclear-santa-2026-12-17"
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/drunk-planet-earth-2026-12-18"
     }
   ],
-  "lastUpdated": "2026-12-17T12:21:27.024334Z",
+  "lastUpdated": "2026-12-18T12:03:01.328998Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1635,5 +1571,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 203
+  "totalShows": 195
 }
