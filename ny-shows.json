@@ -1,86 +1,6 @@
 {
   "shows": [
     {
-      "title": "Frankenstein's Baby",
-      "venue": "Union Hall",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": null,
-      "description": "Frankenstein's Baby",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "10:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "11:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "7:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "7:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "7:35 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "8:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "8:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "9:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-21T00:00:00.000Z",
-      "time": "9:35 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar - Village Underground",
       "date": "2026-12-22T00:00:00.000Z",
@@ -111,14 +31,6 @@
       "time": "6:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "STRANGEGIRLZZ SING TWEEN B!TCHES",
-      "venue": "Caveat",
-      "date": "2026-12-22T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/strangegirlzz-sing-tween-btches-2026-12-22"
     },
     {
       "title": "An Hour with Keith Robinson Show",
@@ -159,14 +71,6 @@
       "time": "8:30 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "FREEDUMB SHOW'S HOLIDAY SPECTACULAR",
-      "venue": "Caveat",
-      "date": "2026-12-22T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/freedumb-shows-holiday-spectacular-2026-12-22"
     },
     {
       "title": "Comedy Showcase",
@@ -553,6 +457,14 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "Hot Gossip with Jonathan van Halem",
+      "venue": "Union Hall",
+      "date": "2027-01-01T00:00:00.000Z",
+      "time": null,
+      "description": "Hot Gossip with Jonathan van Halem",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "KARAOKE TREMENDOUS",
       "venue": "Union Hall",
       "date": "2027-01-01T00:00:00.000Z",
@@ -633,6 +545,14 @@
       "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
+      "title": "Our World Now",
+      "venue": "Union Hall",
+      "date": "2027-01-05T00:00:00.000Z",
+      "time": null,
+      "description": "Our World Now",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar",
       "date": "2027-01-05T00:00:00.000Z",
@@ -687,6 +607,14 @@
       "time": "7:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "HOLLYWOOD LOVE STORY: THE ORIGINAL NEPO BABY SAVES THE WORLD",
+      "venue": "Caveat",
+      "date": "2027-01-07T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/hollywood-love-story-2027-01-07"
     },
     {
       "title": "Comedy Showcase",
@@ -809,6 +737,14 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "WRITE CLUB NYC, CHAPTER 1: TUSSLE & FLOW",
+      "venue": "Caveat",
+      "date": "2027-01-11T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/write-club-nyc-chapter-1-tussle-flow-2027-01-11"
+    },
+    {
       "title": "Comedy Showcase",
       "venue": "Comedy Cellar",
       "date": "2027-01-11T00:00:00.000Z",
@@ -857,11 +793,11 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "Isa & Friends Solve Your Problems",
+      "title": "Body Count hosted by Tessa Belle and Jo Sunday",
       "venue": "Union Hall",
       "date": "2027-01-14T00:00:00.000Z",
       "time": null,
-      "description": "Isa & Friends Solve Your Problems",
+      "description": "Body Count hosted by Tessa Belle and Jo Sunday",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -871,6 +807,14 @@
       "time": "7:01 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Holmes Street",
+      "venue": "Union Hall",
+      "date": "2027-01-15T00:00:00.000Z",
+      "time": null,
+      "description": "Holmes Street",
+      "url": "https://unionhallny.com/calendar"
     },
     {
       "title": "Dave Merheje Live",
@@ -897,12 +841,28 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "Isa & Friends Solve Your Problems",
+      "venue": "Union Hall",
+      "date": "2027-01-17T00:00:00.000Z",
+      "time": null,
+      "description": "Isa & Friends Solve Your Problems",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Frankenstein's Baby",
       "venue": "Union Hall",
       "date": "2027-01-18T00:00:00.000Z",
       "time": null,
       "description": "Frankenstein's Baby",
       "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar",
+      "date": "2027-01-18T00:00:00.000Z",
+      "time": "7:00 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
       "title": "BAGWORK with Ontonio Kareem",
@@ -1009,11 +969,27 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "Steve Martin Presents with Andrew Dismukes and Michael Good",
+      "venue": "Union Hall",
+      "date": "2027-01-31T00:00:00.000Z",
+      "time": null,
+      "description": "Steve Martin Presents with Andrew Dismukes and Michael Good",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Cold Plunge with Kurt Braunohler",
       "venue": "Union Hall",
       "date": "2027-02-03T00:00:00.000Z",
       "time": null,
       "description": "Cold Plunge with Kurt Braunohler",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Jenny Gorelick: SORRY",
+      "venue": "Union Hall",
+      "date": "2027-02-06T00:00:00.000Z",
+      "time": null,
+      "description": "Jenny Gorelick: SORRY",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1054,6 +1030,14 @@
       "date": "2027-02-20T00:00:00.000Z",
       "time": null,
       "description": "Jenny Yang Rehearses Her GOOD EGG One-Hour Special",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Freddie Shanel: The Hour: The Workshop: The Movie",
+      "venue": "Union Hall",
+      "date": "2027-02-20T00:00:00.000Z",
+      "time": null,
+      "description": "Freddie Shanel: The Hour: The Workshop: The Movie",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1193,23 +1177,23 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "NYC PUN OFF - HOLIDAY EDITION",
+      "title": "STRANGEGIRLZZ SING TWEEN B!TCHES",
       "venue": "Caveat",
-      "date": "2027-12-21T00:00:00.000Z",
+      "date": "2027-12-22T00:00:00.000Z",
       "time": "7:00 PM",
       "description": "In-person & Livestream",
-      "url": "https://caveat.nyc/events/nyc-pun-off-holiday-edition-2026-12-21"
+      "url": "https://caveat.nyc/events/strangegirlzz-sing-tween-btches-2026-12-22"
     },
     {
-      "title": "THE DEBATE SHOW!",
+      "title": "FREEDUMB SHOW'S HOLIDAY SPECTACULAR",
       "venue": "Caveat",
-      "date": "2027-12-21T00:00:00.000Z",
+      "date": "2027-12-22T00:00:00.000Z",
       "time": "9:30 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/the-debate-show-2026-12-21"
+      "description": "In-person & Livestream",
+      "url": "https://caveat.nyc/events/freedumb-shows-holiday-spectacular-2026-12-22"
     }
   ],
-  "lastUpdated": "2026-12-21T14:06:32.508126Z",
+  "lastUpdated": "2026-12-22T13:28:52.891611Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1219,5 +1203,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 151
+  "totalShows": 149
 }
