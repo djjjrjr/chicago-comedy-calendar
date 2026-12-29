@@ -1,126 +1,6 @@
 {
   "shows": [
     {
-      "title": "Famous Last Words",
-      "venue": "Union Hall",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": null,
-      "description": "Famous Last Words",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "10:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "10:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "11:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "11:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "11:55 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "12:30 am",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "6:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "6:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "7:01 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "7:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "8:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "8:45 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "9:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-28T00:00:00.000Z",
-      "time": "9:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "PRETTY MAJOR Hosted by Jay Jurden",
       "venue": "Union Hall",
       "date": "2026-12-29T00:00:00.000Z",
@@ -191,14 +71,6 @@
       "time": "6:45 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "LIKE A GOOD NEIGHBOR: JAKE ALEXANDER",
-      "venue": "Caveat",
-      "date": "2026-12-29T00:00:00.000Z",
-      "time": "7:00 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/like-a-good-neighbor-jake-alexander-2026-12-29"
     },
     {
       "title": "Comedy Showcase",
@@ -521,6 +393,14 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "Skintag and Friends",
+      "venue": "Union Hall",
+      "date": "2027-01-02T00:00:00.000Z",
+      "time": null,
+      "description": "Skintag and Friends",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Young Adult Friction: an indie + alt dance party",
       "venue": "Union Hall",
       "date": "2027-01-02T00:00:00.000Z",
@@ -583,14 +463,6 @@
       "time": null,
       "description": "Our World Now",
       "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar",
-      "date": "2027-01-05T00:00:00.000Z",
-      "time": "6:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
       "title": "THE NEW YORK GROOVE LIVE!",
@@ -750,6 +622,14 @@
       "date": "2027-01-10T00:00:00.000Z",
       "time": null,
       "description": "(CLASS) Intro to Storytelling with Moth StorySLAM Champ Adam Wade",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Andrea Jin",
+      "venue": "Union Hall",
+      "date": "2027-01-10T00:00:00.000Z",
+      "time": null,
+      "description": "Andrea Jin",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1049,6 +929,22 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar",
+      "date": "2027-01-25T00:00:00.000Z",
+      "time": "6:00 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar",
+      "date": "2027-01-25T00:00:00.000Z",
+      "time": "7:00 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
       "title": "PRETTY MAJOR Hosted by Jay Jurden",
       "venue": "Union Hall",
       "date": "2027-01-26T00:00:00.000Z",
@@ -1126,6 +1022,14 @@
       "date": "2027-02-03T00:00:00.000Z",
       "time": null,
       "description": "Cold Plunge with Kurt Braunohler",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Girl Mountain Forever",
+      "venue": "Union Hall",
+      "date": "2027-02-04T00:00:00.000Z",
+      "time": null,
+      "description": "Girl Mountain Forever",
       "url": "https://unionhallny.com/calendar"
     },
     {
@@ -1335,9 +1239,17 @@
       "time": null,
       "description": "(CLASS) Developing an Off-Broadway Show with Alison Leiby",
       "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "LIKE A GOOD NEIGHBOR: JAKE ALEXANDER",
+      "venue": "Caveat",
+      "date": "2027-12-29T00:00:00.000Z",
+      "time": "7:00 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/like-a-good-neighbor-jake-alexander-2026-12-29"
     }
   ],
-  "lastUpdated": "2026-12-28T15:23:35.850220Z",
+  "lastUpdated": "2026-12-29T14:31:05.791100Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1347,5 +1259,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 167
+  "totalShows": 156
 }
