@@ -1,86 +1,6 @@
 {
   "shows": [
     {
-      "title": "Best Year Ever",
-      "venue": "Union Hall",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": null,
-      "description": "Best Year Ever",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "New Year's Eve Time Machine! *Tickets available at the door only.",
-      "venue": "Union Hall",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": null,
-      "description": "New Year's Eve Time Machine! *Tickets available at the door only.",
-      "url": "https://unionhallny.com/calendar"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "10:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "10:01 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "10:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "10:31 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - MacDougal Street",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "8:00 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Village Underground",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "8:01 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Bar)",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "8:30 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "Comedy Showcase",
-      "venue": "Comedy Cellar - Fat Black Pussycat (Lounge)",
-      "date": "2026-12-31T00:00:00.000Z",
-      "time": "8:31 pm",
-      "description": "Lineup to be announced",
-      "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
       "title": "Whiplash",
       "venue": "Union Hall",
       "date": "2027-01-01T00:00:00.000Z",
@@ -215,14 +135,6 @@
       "time": "9:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
-    },
-    {
-      "title": "STORY-OKE: SING AND TELL",
-      "venue": "Caveat",
-      "date": "2027-01-01T00:00:00.000Z",
-      "time": "9:30 PM",
-      "description": "In-person",
-      "url": "https://caveat.nyc/events/story-oke-sing-and-tell-2027-01-01"
     },
     {
       "title": "Comedy Showcase",
@@ -913,6 +825,14 @@
       "url": "https://caveat.nyc/events/arguments-and-grievances-2027-01-08"
     },
     {
+      "title": "Richard Perez: For One Night Okay",
+      "venue": "Union Hall",
+      "date": "2027-01-09T00:00:00.000Z",
+      "time": null,
+      "description": "Richard Perez: For One Night Okay",
+      "url": "https://unionhallny.com/calendar"
+    },
+    {
       "title": "Hoodo Hersi: Extraordinary Alien (a pretty funny comedy show)",
       "venue": "Union Hall",
       "date": "2027-01-09T00:00:00.000Z",
@@ -1169,6 +1089,14 @@
       "url": "https://caveat.nyc/events/society-fundraiser-2027-01-16"
     },
     {
+      "title": "TECH COMEDY NIGHT (FEAT. VIRAL CREATORS)",
+      "venue": "Caveat",
+      "date": "2027-01-16T00:00:00.000Z",
+      "time": "9:30 PM",
+      "description": "In-person",
+      "url": "https://caveat.nyc/events/tech-comedy-night-feat-viral-creators-2027-01-16"
+    },
+    {
       "title": "Isa & Friends Solve Your Problems",
       "venue": "Union Hall",
       "date": "2027-01-17T00:00:00.000Z",
@@ -1215,6 +1143,14 @@
       "time": "8:00 pm",
       "description": "Lineup to be announced",
       "url": "https://www.comedycellar.com/reservations-newyork/"
+    },
+    {
+      "title": "Pizzazz with Gary Gulman",
+      "venue": "Union Hall",
+      "date": "2027-01-20T00:00:00.000Z",
+      "time": null,
+      "description": "Pizzazz with Gary Gulman",
+      "url": "https://unionhallny.com/calendar"
     },
     {
       "title": "Comedy Showcase",
@@ -1359,6 +1295,14 @@
       "time": null,
       "description": "Gavin Matts: (failure)",
       "url": "https://unionhallny.com/calendar"
+    },
+    {
+      "title": "Comedy Showcase",
+      "venue": "Comedy Cellar",
+      "date": "2027-01-28T00:00:00.000Z",
+      "time": "7:01 pm",
+      "description": "Lineup to be announced",
+      "url": "https://www.comedycellar.com/reservations-newyork/"
     },
     {
       "title": "Ru Anon",
@@ -1649,15 +1593,15 @@
       "url": "https://unionhallny.com/calendar"
     },
     {
-      "title": "IN BED BY 1:00",
+      "title": "STORY-OKE: SING AND TELL",
       "venue": "Caveat",
-      "date": "2027-12-31T00:00:00.000Z",
-      "time": "9:00 PM",
+      "date": "2028-01-01T00:00:00.000Z",
+      "time": "9:30 PM",
       "description": "In-person",
-      "url": "https://caveat.nyc/events/in-bed-by-100-2026-12-31"
+      "url": "https://caveat.nyc/events/story-oke-sing-and-tell-2027-01-01"
     }
   ],
-  "lastUpdated": "2026-12-31T13:56:27.228128Z",
+  "lastUpdated": "2027-01-01T14:27:38.104043Z",
   "sources": [
     "DoNYC",
     "Caveat",
@@ -1667,5 +1611,5 @@
     "UCB Theatre",
     "The Bell House"
   ],
-  "totalShows": 207
+  "totalShows": 200
 }
